@@ -64,18 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HelpAlive provides an AI‑powered in‑app customer support agent that helps SaaS users by planning and executing steps when they encounter issues. The platform integrates with applications to offer contextual assistance, automate troubleshooting, and improve user experience through conversational AI and workflow automation.
+HelpAlive is a customer agent built into your product, for support, onboarding and success. When a user asks a question or gets stuck, it plans the steps on their screen and does them.
 
-**Areas:** Support · Onboarding · Customer Success · AI Agent
+**Areas:** Support · Onboarding · Customer Success · AI Agents · Customer Support · AI Agent · In‑app Help
 
 ## HelpAlive on APIs.io
 
 Everything profiled for HelpAlive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/helpalive-com/](https://apis.io/providers/helpalive-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
 - [Docs API](https://apis.io/apis/helpalive-com/docs-api/) — Push private documentation into the HelpAlive customer support agent.
-- [HelpAlive API](https://apis.io/apis/helpalive-com/helpalive-com-api/) — HelpAlive API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-21); not the provider's own document.
 
 ### Published properties
 
@@ -104,11 +103,12 @@ Spectral rulesets for the provider's contracts.
 
 - [HelpAlive API Rules](https://apis.io/rules/helpalive-com/helpalive-com-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [HelpAlive Domain Security](https://apis.io/security/helpalive-com/helpalive-com-domain-security/)
+- [HelpAlive Trust Center](https://apis.io/security/helpalive-com/helpalive-com-trust-center/)
 
 #### Plans and pricing (1)
 
@@ -127,50 +127,64 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://app.helpalive.com/signup)
 - [Support](https://app.helpalive.com/help)
 - [Changelog](https://docs.helpalive.com/changelog)
+- [Security](https://helpalive.com/security)
+- [Compliance](https://helpalive.com/security)
 - [Terms of service](https://helpalive.com/legal/terms)
 - [Privacy policy](https://helpalive.com/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 51.9** — developing · rubric 0.27.0 · scored 2026-12-21
+**Kin Score 45.8** — developing · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.3 |
-| Contract quality | 55.2 |
+| Discoverability | 66.7 |
+| Contract quality | 17.5 |
 | Contract governance | 79.1 |
-| Operational transparency | 15.8 |
-| Developer ergonomics | 32.6 |
-| Access clarity | 73.2 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 31.9 |
+| Access clarity | 71.9 |
 
-**Agent readiness 29.1** — agent-ready
+**Agent readiness 8.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | yes |
+| Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
-| Well Known Catalog | — |
-| Consent Identity | — |
-| Agent Card | conformant |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/helpalive-com/](https://apis.io/providers/helpalive-com/).
 
